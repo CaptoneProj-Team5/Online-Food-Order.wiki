@@ -1,9 +1,9 @@
 # Capstone project 2020
 
-# Team 5 :
+# Team 5
 ![WhatsApp Image 2020-05-13 at 9 56 34 PM](https://user-images.githubusercontent.com/62633536/81885836-361a0100-9569-11ea-9355-e2b258ffdafb.jpeg)
 
-# Team Members :
+# Team Members
 
 * Kirtan Gajjar : kg72400n@pace.edu
 * Rudra Dave : rd49956n@pace.edu
@@ -11,11 +11,11 @@
 * Riya Modi : rm92192n@pace.edu
 * Rahul Meher : rm28553n@pace.edu
 
-# Project Description :
+# Project Description
 
 In today’s age of fast food and take-out, many canteens have chosen to focus on quick preparation and speedy delivery of orders rather than offering a rich dining experience. This project is an online application to order food from the cafeteria of the university.  Canteen food ordering system is an online system in which students can order from the web application and pick it from the cafeteria of the university. This web-application will save time for students who used to stand in line to get food in the cafeteria. Our project will show all the available food items of the cafeteria of the university and students will be able to place orders from the web-application, also students will be able to check the status of their order from the application. We are going to make a Web-application because it is accessible from a range of devices and anyone can use it because there is no installation.  
 
-# Technologies and Tools :
+# Technologies and Tools
 * Angular
 * Ionic 4
 * Firebase
@@ -23,7 +23,7 @@ In today’s age of fast food and take-out, many canteens have chosen to focus o
 * Git/Github
 * Google Docs
 
-# Deliverables :
+# Deliverables
 
 ## Semester 1 :
 
@@ -33,9 +33,9 @@ In today’s age of fast food and take-out, many canteens have chosen to focus o
 
 [Deliverable 3](https://docs.google.com/presentation/d/1FcxpWmr0RVLLcFcbfQEzP1Ckvxl1IAiRF8Uh_In6tiI/edit#slide=id.gc6f73a04f_0_0)
 
-# Technical Paper :
+# Technical Paper
 
-# Communication Channel:
+# Communication Channel
 
 * Gmail
 * Weekly Zoom Meetings
