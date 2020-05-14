@@ -1,4 +1,4 @@
-# Online Food Order - Capstone project 2020
+# Capstone project 2020
 
 # Team 5 :
 
