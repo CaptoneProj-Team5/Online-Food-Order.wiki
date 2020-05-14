@@ -66,4 +66,4 @@ Displaying the food items ordered in the cart along with the details to be enter
 
 [User Story 2](https://docs.google.com/presentation/d/1rLAX444oWk0KX7lBfgKH2wK7w6QJtUHJTDPyvQXdL7A/edit?usp=sharing)
 
-[User story 3](https://docs.google.com/presentation/d/1ep2EFrKkKxedceBeqlxyU3usjCpbGm_VyJo0VUFVJcg/edit?usp=sharing)
+[User Story 3](https://docs.google.com/presentation/d/1ep2EFrKkKxedceBeqlxyU3usjCpbGm_VyJo0VUFVJcg/edit?usp=sharing)
