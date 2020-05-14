@@ -51,6 +51,10 @@ Displaying the food items ordered in the cart along with the details to be enter
 # Technical Paper
 [Technical Paper](https://drive.google.com/file/d/1W2P3MyTtlaLInCup1LE4nKPL3y4ubZx_/view?usp=sharing)
 
+# Project Video
+
+[Video](https://drive.google.com/file/d/1JItYWZVrfW2lo1Alkp0gBHuwvmDygOdj/view)
+
 # Communication Channel
 
 * Gmail
