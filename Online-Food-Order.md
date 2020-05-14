@@ -5,11 +5,11 @@
 
 # Team Members :
 
-* Kirtan Gajjar: kg72400n@pace.edu
-* Rudra Dave: rd49956n@pace.edu
-* Pragna Patel: pp33978n@pace.edu
-* Riya Modi: rm92192n@pace.edu
-* Rahul Meher: rm28553n@pace.edu
+* Kirtan Gajjar : kg72400n@pace.edu
+* Rudra Dave : rd49956n@pace.edu
+* Pragna Patel : pp33978n@pace.edu
+* Riya Modi : rm92192n@pace.edu
+* Rahul Meher : rm28553n@pace.edu
 
 # Project Description :
 
