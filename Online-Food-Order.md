@@ -56,15 +56,10 @@ Displaying the food items ordered in the cart along with the details to be enter
 * Gmail
 * Weekly Zoom Meetings
 
-# User Story 1
+# User Story 
 
-Hi, I am Rudra Dave studying Master’s in computer science from Pace University. It’s really difficult for me to wait in a queue for a long time before the lecture. I wish we had an online food ordering system like this where I can easily order my food on my way to pace university and take the food upon arrival. This type of application makes it easy for me and people who commute from different areas.
+[User Story 1](https://docs.google.com/presentation/d/1HP859lXTdmxjGYgZAkrikA3nIk9J38NwocDxQmlZSm8/edit?usp=sharing)
 
-# User Story 2
+[User Story 2](https://docs.google.com/presentation/d/1rLAX444oWk0KX7lBfgKH2wK7w6QJtUHJTDPyvQXdL7A/edit?usp=sharing)
 
-Hi, this is Rahul who is currently a commuter who stays in New Jersey and comes a long way to the school. If people like him have direct access to the canteen system than I would be so cool. He can order his coffee from Starbucks or even any food item from the canteen and make a dish of his own choice and enjoy the meal before or after the lecture whenever he travels. This type of application is a time saver for people like Rahul and makes our system go digital. We can have a two-step online verification process while registration which is on our pace blackboard portal currently. 
-
-# User Story 3
-
-Hi, I am Pragna Patel pursuing my master’s from Pace University. I’m a computer science student, so always keen to see everything digital. If we do have an online platform for canteen than it would have been so much easy for resident students like me, we can just order the food using the mobile application and estimate the pickup time in the application and take out the food whenever we need it. Since I always find it very difficult to take out and carry my pace canteen card(Pace College ID Card), if we do have a system like this then it would be so much easy for a resident student like me to link our card with the system.
-
+[User story 3](https://docs.google.com/presentation/d/1ep2EFrKkKxedceBeqlxyU3usjCpbGm_VyJo0VUFVJcg/edit?usp=sharing)
