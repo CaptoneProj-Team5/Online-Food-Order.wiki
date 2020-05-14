@@ -15,6 +15,21 @@
 
 In today’s age of fast food and take-out, many canteens have chosen to focus on quick preparation and speedy delivery of orders rather than offering a rich dining experience. This project is an online application to order food from the cafeteria of the university.  Canteen food ordering system is an online system in which students can order from the web application and pick it from the cafeteria of the university. This web-application will save time for students who used to stand in line to get food in the cafeteria. Our project will show all the available food items of the cafeteria of the university and students will be able to place orders from the web-application, also students will be able to check the status of their order from the application. We are going to make a Web-application because it is accessible from a range of devices and anyone can use it because there is no installation.  
 
+# MVP Goals
+
+Our MVP goals include
+
+* Canteen Home page
+* Student Log-in page with authentication
+* New Student Sign-up page
+* User Profile Creation page
+* Menu Page:
+ Displaying all the Food items in the canteen depending on its types.
+* Gallery page: 
+Displaying the pictures of the canteen and its description.
+* Checkout Page:
+Displaying the food items ordered in the cart along with the details to be entered by the user.
+
 # Technologies and Tools
 * Angular
 * Ionic 4
