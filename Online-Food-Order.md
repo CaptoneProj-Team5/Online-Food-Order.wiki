@@ -1,7 +1,7 @@
 # Capstone project 2020
 
 # Team 5 :
-
+![WhatsApp Image 2020-05-13 at 9 56 34 PM](https://user-images.githubusercontent.com/62633536/81885836-361a0100-9569-11ea-9355-e2b258ffdafb.jpeg)
 
 # Team Members :
 
