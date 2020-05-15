@@ -60,10 +60,10 @@ Displaying the food items ordered in the cart along with the details to be enter
 * Gmail
 * Weekly Zoom Meetings
 
-# User Story 
+# Persona 
 
-[User Story 1](https://docs.google.com/presentation/d/1HP859lXTdmxjGYgZAkrikA3nIk9J38NwocDxQmlZSm8/edit?usp=sharing)
+[Persona 1](https://docs.google.com/presentation/d/1HP859lXTdmxjGYgZAkrikA3nIk9J38NwocDxQmlZSm8/edit?usp=sharing)
 
-[User Story 2](https://docs.google.com/presentation/d/1rLAX444oWk0KX7lBfgKH2wK7w6QJtUHJTDPyvQXdL7A/edit?usp=sharing)
+[Persona 2](https://docs.google.com/presentation/d/1rLAX444oWk0KX7lBfgKH2wK7w6QJtUHJTDPyvQXdL7A/edit?usp=sharing)
 
-[User Story 3](https://docs.google.com/presentation/d/1ep2EFrKkKxedceBeqlxyU3usjCpbGm_VyJo0VUFVJcg/edit?usp=sharing)
+[Persona 3](https://docs.google.com/presentation/d/1ep2EFrKkKxedceBeqlxyU3usjCpbGm_VyJo0VUFVJcg/edit?usp=sharing)
