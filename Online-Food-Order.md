@@ -60,6 +60,10 @@ Displaying the food items ordered in the cart along with the details to be enter
 * Gmail
 * Weekly Zoom Meetings
 
+# User Manual
+
+[User Manual](https://docs.google.com/document/d/1WWoVwznJ1E3wmk5F2wJYC8qrkDNIuWRwDM03NpuSY90/edit)
+
 # Persona 
 
 [Persona 1](https://docs.google.com/presentation/d/1HP859lXTdmxjGYgZAkrikA3nIk9J38NwocDxQmlZSm8/edit?usp=sharing)
