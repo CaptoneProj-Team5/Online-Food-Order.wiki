@@ -46,7 +46,7 @@ Displaying the food items ordered in the cart along with the details to be enter
 
 [Deliverable 2](https://docs.google.com/presentation/d/1-HPDLZWby01w0BHAtsAGpCuYGPJ7RaxW2RfUxTqlDJY/edit#slide=id.gc6f73a04f_0_0)
 
-[Deliverable 3](https://docs.google.com/presentation/d/1FcxpWmr0RVLLcFcbfQEzP1Ckvxl1IAiRF8Uh_In6tiI/edit#slide=id.gc6f73a04f_0_0)
+[Deliverable 4](https://docs.google.com/presentation/d/1FcxpWmr0RVLLcFcbfQEzP1Ckvxl1IAiRF8Uh_In6tiI/edit#slide=id.gc6f73a04f_0_0)
 
 # Technical Paper
 [Technical Paper](https://drive.google.com/file/d/1W2P3MyTtlaLInCup1LE4nKPL3y4ubZx_/view?usp=sharing)
