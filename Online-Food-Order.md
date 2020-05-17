@@ -42,7 +42,7 @@ Displaying the food items ordered in the cart along with the details to be enter
 
 ## Semester 1 :
 
-[Deliverable 1](https://github.com/CaptoneProj-Team5/Online-Food-Order/wiki/Online-Food-Order)
+[Deliverable 1](https://docs.google.com/presentation/d/1wzZgocTxUNGyFe-0qz8mzS3PaYA7nIo6Xgw9833uo0U/edit#slide=id.g6f3a38fe87_1_33)
 
 [Deliverable 2](https://docs.google.com/presentation/d/1-HPDLZWby01w0BHAtsAGpCuYGPJ7RaxW2RfUxTqlDJY/edit#slide=id.gc6f73a04f_0_0)
 
