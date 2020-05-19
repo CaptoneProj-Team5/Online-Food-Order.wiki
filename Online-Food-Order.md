@@ -57,7 +57,7 @@ Displaying the food items ordered in the cart along with the details to be enter
 
 [Project Demo](https://drive.google.com/file/d/1JItYWZVrfW2lo1Alkp0gBHuwvmDygOdj/view)
 
-# Project Deployment and Instruction
+# Project Build and Deployment Instruction
 
 * [Link](https://drive.google.com/file/d/1bew-aQRDTuLrInlkiRMg5lUzHfSCXb-U/view)
 
