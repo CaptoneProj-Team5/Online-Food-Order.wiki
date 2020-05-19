@@ -42,38 +42,42 @@ Displaying the food items ordered in the cart along with the details to be enter
 
 ## Semester 1 :
 
-[Deliverable 1](https://docs.google.com/presentation/d/1wzZgocTxUNGyFe-0qz8mzS3PaYA7nIo6Xgw9833uo0U/edit#slide=id.g6f3a38fe87_1_33)
+* [Deliverable 1](https://docs.google.com/presentation/d/1wzZgocTxUNGyFe-0qz8mzS3PaYA7nIo6Xgw9833uo0U/edit#slide=id.g6f3a38fe87_1_33)
 
-[Deliverable 2](https://docs.google.com/presentation/d/1-HPDLZWby01w0BHAtsAGpCuYGPJ7RaxW2RfUxTqlDJY/edit#slide=id.gc6f73a04f_0_0)
+* [Deliverable 2](https://docs.google.com/presentation/d/1-HPDLZWby01w0BHAtsAGpCuYGPJ7RaxW2RfUxTqlDJY/edit#slide=id.gc6f73a04f_0_0)
 
-[Deliverable 4](https://docs.google.com/presentation/d/1FcxpWmr0RVLLcFcbfQEzP1Ckvxl1IAiRF8Uh_In6tiI/edit#slide=id.gc6f73a04f_0_0)
+* [Deliverable 4](https://docs.google.com/presentation/d/1FcxpWmr0RVLLcFcbfQEzP1Ckvxl1IAiRF8Uh_In6tiI/edit#slide=id.gc6f73a04f_0_0)
 
 # Technical Paper
-[Technical Paper](https://drive.google.com/file/d/1W2P3MyTtlaLInCup1LE4nKPL3y4ubZx_/view?usp=sharing)
+* [Technical Paper](https://drive.google.com/file/d/1W2P3MyTtlaLInCup1LE4nKPL3y4ubZx_/view?usp=sharing)
 
 # Project Video
 
-[Final Presentation Video](https://drive.google.com/file/d/1HkiMu46f0JpeY47Na1TAag8viykf0wSn/view?usp=sharing)
+* [Final Presentation Video](https://drive.google.com/file/d/1HkiMu46f0JpeY47Na1TAag8viykf0wSn/view?usp=sharing)
 
-[Project Demo](https://drive.google.com/file/d/1JItYWZVrfW2lo1Alkp0gBHuwvmDygOdj/view)
+* [Project Demo](https://drive.google.com/file/d/1JItYWZVrfW2lo1Alkp0gBHuwvmDygOdj/view)
 
 # Project Build and Deployment Instruction
 
 * [Link](https://drive.google.com/file/d/1bew-aQRDTuLrInlkiRMg5lUzHfSCXb-U/view)
+
+# Project Report
+
+* [Report](https://docs.google.com/document/d/1XtLa1woz3scHUx13hS-ka-7bzzeJPzp5M5RwGc-vfvY/edit#heading=h.t83pvodtqhr8)
+
+# User Manual
+
+* [User Manual](https://drive.google.com/file/d/1zIp5QigUGtSCZN8lkrUkDarp5uzW_de5/view?usp=sharing)
 
 # Communication Channel
 
 * Gmail
 * Weekly Zoom Meetings
 
-# User Manual
-
-[User Manual](https://drive.google.com/file/d/1zIp5QigUGtSCZN8lkrUkDarp5uzW_de5/view?usp=sharing)
-
 # Persona 
 
-[Persona 1](https://docs.google.com/presentation/d/1HP859lXTdmxjGYgZAkrikA3nIk9J38NwocDxQmlZSm8/edit?usp=sharing)
+* [Persona 1](https://docs.google.com/presentation/d/1HP859lXTdmxjGYgZAkrikA3nIk9J38NwocDxQmlZSm8/edit?usp=sharing)
 
-[Persona 2](https://docs.google.com/presentation/d/1rLAX444oWk0KX7lBfgKH2wK7w6QJtUHJTDPyvQXdL7A/edit?usp=sharing)
+* [Persona 2](https://docs.google.com/presentation/d/1rLAX444oWk0KX7lBfgKH2wK7w6QJtUHJTDPyvQXdL7A/edit?usp=sharing)
 
-[Persona 3](https://docs.google.com/presentation/d/1ep2EFrKkKxedceBeqlxyU3usjCpbGm_VyJo0VUFVJcg/edit?usp=sharing)
+* [Persona 3](https://docs.google.com/presentation/d/1ep2EFrKkKxedceBeqlxyU3usjCpbGm_VyJo0VUFVJcg/edit?usp=sharing)
