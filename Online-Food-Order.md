@@ -68,7 +68,7 @@ Displaying the food items ordered in the cart along with the details to be enter
 
 # User Manual
 
-[User Manual](https://docs.google.com/document/d/1WWoVwznJ1E3wmk5F2wJYC8qrkDNIuWRwDM03NpuSY90/edit)
+[User Manual](https://drive.google.com/file/d/10JoVpnpkjZ6fohzBDUZ86WZ7IVlwtbWL/view)
 
 # Persona 
 
