@@ -63,7 +63,7 @@ Displaying the food items ordered in the cart along with the details to be enter
 
 # Project Report
 
-* [Report](https://docs.google.com/document/d/1XtLa1woz3scHUx13hS-ka-7bzzeJPzp5M5RwGc-vfvY/edit#heading=h.t83pvodtqhr8)
+* [Final Report](https://drive.google.com/file/d/1E8g9jndihsPcmPJUTL-7zFa32vkLC6sR/view?usp=sharing)
 
 # User Manual
 
