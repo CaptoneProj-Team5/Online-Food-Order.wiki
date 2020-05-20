@@ -42,11 +42,12 @@ Displaying the food items ordered in the cart along with the details to be enter
 
 ## Semester 1 :
 
-* [Deliverable 1](https://docs.google.com/presentation/d/1wzZgocTxUNGyFe-0qz8mzS3PaYA7nIo6Xgw9833uo0U/edit#slide=id.g6f3a38fe87_1_33)
+* [Deliverable 1](https://drive.google.com/file/d/1idnnptkudpWfca4IXQ-TOO1Lg6ePJEFR/view?usp=sharing)
 
-* [Deliverable 2](https://docs.google.com/presentation/d/1-HPDLZWby01w0BHAtsAGpCuYGPJ7RaxW2RfUxTqlDJY/edit#slide=id.gc6f73a04f_0_0)
+* [Deliverable 2](https://drive.google.com/file/d/19dBjVvreMk9Niq-bpKqXM6SSsXETypFY/view?usp=sharing)
 
-* [Deliverable 4](https://docs.google.com/presentation/d/1FcxpWmr0RVLLcFcbfQEzP1Ckvxl1IAiRF8Uh_In6tiI/edit#slide=id.gc6f73a04f_0_0)
+* [Deliverable 4]
+(https://drive.google.com/file/d/1b39814Lu0gRH8NofrrvAdF_unvvdDlPF/view?usp=sharing)
 
 # Technical Paper
 * [Technical Paper](https://drive.google.com/file/d/1W2P3MyTtlaLInCup1LE4nKPL3y4ubZx_/view?usp=sharing)
