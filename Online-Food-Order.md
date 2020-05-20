@@ -46,8 +46,7 @@ Displaying the food items ordered in the cart along with the details to be enter
 
 * [Deliverable 2](https://drive.google.com/file/d/19dBjVvreMk9Niq-bpKqXM6SSsXETypFY/view?usp=sharing)
 
-* [Deliverable 4]
-(https://drive.google.com/file/d/1b39814Lu0gRH8NofrrvAdF_unvvdDlPF/view?usp=sharing)
+* [Deliverable 4](https://drive.google.com/file/d/1b39814Lu0gRH8NofrrvAdF_unvvdDlPF/view?usp=sharing)
 
 # Technical Paper
 * [Technical Paper](https://drive.google.com/file/d/1W2P3MyTtlaLInCup1LE4nKPL3y4ubZx_/view?usp=sharing)
