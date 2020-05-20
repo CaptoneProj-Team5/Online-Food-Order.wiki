@@ -76,8 +76,8 @@ Displaying the food items ordered in the cart along with the details to be enter
 
 # Persona 
 
-* [Persona 1](https://docs.google.com/presentation/d/1HP859lXTdmxjGYgZAkrikA3nIk9J38NwocDxQmlZSm8/edit?usp=sharing)
+* [Persona 1](https://drive.google.com/file/d/1rDTfPz5ZXWZeab-kdXSSytXLxy4ob8g-/view?usp=sharing)
 
-* [Persona 2](https://docs.google.com/presentation/d/1rLAX444oWk0KX7lBfgKH2wK7w6QJtUHJTDPyvQXdL7A/edit?usp=sharing)
+* [Persona 2](https://drive.google.com/file/d/1_x1ZjqA2aNw8MiQ5MxBcqlIIh8mVxXZx/view?usp=sharing)
 
-* [Persona 3](https://docs.google.com/presentation/d/1ep2EFrKkKxedceBeqlxyU3usjCpbGm_VyJo0VUFVJcg/edit?usp=sharing)
+* [Persona 3](https://drive.google.com/file/d/1j5lgxfoMfQtJnY4cQV3w0w3PfIdz7Z50/view?usp=sharing)
