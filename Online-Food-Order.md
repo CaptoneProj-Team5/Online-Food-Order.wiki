@@ -49,7 +49,7 @@ Displaying the food items ordered in the cart along with the details to be enter
 * [Deliverable 4](https://drive.google.com/file/d/1b39814Lu0gRH8NofrrvAdF_unvvdDlPF/view?usp=sharing)
 
 # Technical Paper
-* [Technical Paper](https://drive.google.com/file/d/1W2P3MyTtlaLInCup1LE4nKPL3y4ubZx_/view?usp=sharing)
+* [Technical Paper](https://drive.google.com/drive/u/0/my-drive)
 
 # Project Video
 
