@@ -82,5 +82,5 @@ Displaying the food items ordered in the cart along with the details to be enter
 
 * [Persona 3](https://drive.google.com/file/d/1j5lgxfoMfQtJnY4cQV3w0w3PfIdz7Z50/view?usp=sharing)
 
-#Design Document 
-*Link(https://drive.google.com/file/d/1kPyq11KPVMNUp_Zxd6ZY29tnYD8O6sui/view?usp=sharing)
+# Design Document 
+* [Link](https://drive.google.com/file/d/1kPyq11KPVMNUp_Zxd6ZY29tnYD8O6sui/view?usp=sharing)
