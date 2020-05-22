@@ -84,3 +84,10 @@ Displaying the food items ordered in the cart along with the details to be enter
 
 # Design Document 
 * [Link](https://drive.google.com/file/d/1kPyq11KPVMNUp_Zxd6ZY29tnYD8O6sui/view?usp=sharing)
+
+# Team Members role
+* Rudra - Project Manager and Developer 
+* Kirtan - Developer 
+* Pragna-  Business analysts 
+* Rahul Meher - Database admin 
+* Riya Modi - Tester
