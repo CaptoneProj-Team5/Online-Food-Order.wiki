@@ -89,5 +89,5 @@ Displaying the food items ordered in the cart along with the details to be enter
 * Rudra - Project Manager and Developer 
 * Kirtan - Developer 
 * Pragna-  Business analysts 
-* Rahul Meher - Database admin 
+* Rahul Meher - Database admin and product owner 
 * Riya Modi - Tester
