@@ -48,6 +48,9 @@ Displaying the food items ordered in the cart along with the details to be enter
 
 * [Deliverable 4](https://drive.google.com/file/d/1b39814Lu0gRH8NofrrvAdF_unvvdDlPF/view?usp=sharing)
 
+## Semester 2:
+
+* [Deliverable 5](https://drive.google.com/file/d/1MhpG3dLlx810c1Du9Tn95qe1_PWbZ5z_/view?usp=sharing)
 # Technical Paper
 * [Technical Paper](https://drive.google.com/file/d/1tG8SqczDOf-tn15gfb318cIVlHKUw4Pd/view?usp=sharing)
 
