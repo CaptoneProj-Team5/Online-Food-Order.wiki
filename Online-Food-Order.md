@@ -40,7 +40,7 @@ Displaying the food items ordered in the cart along with the details to be enter
 
 # Deliverables
 
-## Semester 1 :
+## CS691 - Semester 1:
 
 * [Deliverable 1](https://drive.google.com/file/d/1idnnptkudpWfca4IXQ-TOO1Lg6ePJEFR/view?usp=sharing)
 
@@ -48,13 +48,13 @@ Displaying the food items ordered in the cart along with the details to be enter
 
 * [Deliverable 4](https://drive.google.com/file/d/1b39814Lu0gRH8NofrrvAdF_unvvdDlPF/view?usp=sharing)
 
-## Semester 2:
+## CS692 - Semester 2:
 
-* [Deliverable 5](https://drive.google.com/file/d/1MhpG3dLlx810c1Du9Tn95qe1_PWbZ5z_/view?usp=sharing)
+* [Deliverable 1](https://drive.google.com/file/d/1MhpG3dLlx810c1Du9Tn95qe1_PWbZ5z_/view?usp=sharing)
 
-* [Deliverable 6](https://docs.google.com/presentation/d/1SbDI212QYBml-62Z-rllBLYVpxDpkoRR3Qy-N_qrZSg/edit#slide=id.gacb58f74d3_2_46)
+* [Deliverable 2](https://docs.google.com/presentation/d/1SbDI212QYBml-62Z-rllBLYVpxDpkoRR3Qy-N_qrZSg/edit#slide=id.gacb58f74d3_2_46)
 
-* [Deliverable 7](https://docs.google.com/presentation/d/14wiSObLwDS4tx14n2kHl1OuIEenOSy07uqlRuUffS10/edit#slide=id.p11)
+* [Deliverable 3](https://docs.google.com/presentation/d/14wiSObLwDS4tx14n2kHl1OuIEenOSy07uqlRuUffS10/edit#slide=id.p11)
 
 # Technical Paper
 * [Technical Paper](https://drive.google.com/file/d/1tG8SqczDOf-tn15gfb318cIVlHKUw4Pd/view?usp=sharing)
