@@ -73,11 +73,11 @@ Displaying the food items ordered in the cart along with the details to be enter
 
 # Project Report
 
-* [Final Report](https://drive.google.com/file/d/1E8g9jndihsPcmPJUTL-7zFa32vkLC6sR/view?usp=sharing)
+* [Final Report](https://drive.google.com/file/d/16zqQ4yZ5pNWyYWvRpcWSXrZ1q6XOhDu0/view?usp=sharing)
 
 # User Manual
 
-* [User Manual](https://drive.google.com/file/d/1zIp5QigUGtSCZN8lkrUkDarp5uzW_de5/view?usp=sharing)
+* [User Manual](https://drive.google.com/file/d/1pREYyY8L5VoSwQOzysJHdI9rrOLWTtJR/view?usp=sharing)
 
 # Communication Channel
 
