@@ -84,20 +84,12 @@ Displaying the food items ordered in the cart along with the details to be enter
 * Gmail
 * Weekly Zoom Meetings
 
-# Persona 
-
-* [Persona 1](https://drive.google.com/file/d/1rDTfPz5ZXWZeab-kdXSSytXLxy4ob8g-/view?usp=sharing)
-
-* [Persona 2](https://drive.google.com/file/d/1_x1ZjqA2aNw8MiQ5MxBcqlIIh8mVxXZx/view?usp=sharing)
-
-* [Persona 3](https://drive.google.com/file/d/1j5lgxfoMfQtJnY4cQV3w0w3PfIdz7Z50/view?usp=sharing)
-
 # Demo Link 
 * [Link](https://drive.google.com/file/d/1cHlhYgDLtcb6co9GHORI3CQPcDwwEMho/view)
 
 # Team Members role
 * Rudra Dave - Project Manager and Developer 
-* Kirtan Gajjar - Developer 
+* Kirtan Gajjar - Developer and product owner
 * Pragna Patel -  Business analysts 
-* Rahul Meher - Database admin and product owner 
+* Rahul Meher - Developer 
 * Riya Modi - Tester
