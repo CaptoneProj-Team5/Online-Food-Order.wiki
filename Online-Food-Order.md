@@ -63,9 +63,9 @@ Displaying the food items ordered in the cart along with the details to be enter
 
 # Project Video
 
-* [Final Presentation Video](https://drive.google.com/file/d/1HkiMu46f0JpeY47Na1TAag8viykf0wSn/view?usp=sharing)
+* [Final Presentation Video](https://drive.google.com/file/d/1oNtfD8Lom5PAxTT-jfwi0h6KzQrRjHDK/view?usp=sharing)
 
-* [Project Demo](https://drive.google.com/file/d/1JItYWZVrfW2lo1Alkp0gBHuwvmDygOdj/view)
+* [Project Demo](https://drive.google.com/file/d/1GWUk_ojuKmbRC3x-1eUItfayI7k89PgP/view?usp=sharing)
 
 # Project Build and Deployment Instruction
 
